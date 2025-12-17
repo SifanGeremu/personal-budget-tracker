@@ -1,0 +1,194 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "profile": {
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "initials": "JD",
+        "phone": "+1 (555) 123-4567",
+        "subscription": "premium",
+        "status": "active",
+        "joinDate": "2024-01-15",
+        "lastActive": "2024-01-20"
+      },
+      "stats": {
+        "totalTransactions": 156,
+        "totalSpent": 12450.75
+      }
+    },
+    {
+      "id": "2",
+      "profile": {
+        "name": "Sarah Johnson",
+        "email": "sarah.j@example.com",
+        "initials": "SJ",
+        "phone": "+1 (555) 987-6543",
+        "subscription": "free",
+        "status": "inactive",
+        "joinDate": "2024-02-10",
+        "lastActive": "2024-03-01"
+      },
+      "stats": {
+        "totalTransactions": 89,
+        "totalSpent": 6780.25
+      }
+    },
+    {
+      "id": 3,
+      "profile": {
+        "name": "Michael Lopez",
+        "email": "michael.lopez@example.com",
+        "initials": "ML",
+        "phone": "+1 (555) 222-3344",
+        "subscription": "free",
+        "status": "active",
+        "joinDate": "2024-03-05",
+        "lastActive": "2024-03-07"
+      },
+      "stats": {
+        "totalTransactions": 45,
+        "totalSpent": 2100.9
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Food",
+      "user_id": null,
+      "is_default": true,
+      "created_at": "2025-09-01",
+      "updated_at": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "name": "Groceries",
+      "user_id": 1,
+      "is_default": false,
+      "created_at": "2025-09-02",
+      "updated_at": "2025-09-02"
+    },
+    {
+      "id": 11,
+      "name": "Salary",
+      "user_id": null,
+      "is_default": true,
+      "created_at": "2025-09-01",
+      "updated_at": "2025-09-01"
+    },
+    {
+      "id": 12,
+      "name": "Transportation",
+      "user_id": 1,
+      "is_default": false,
+      "created_at": "2025-09-02",
+      "updated_at": "2025-09-02"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "101",
+      "user_id": 1,
+      "category_id": 12,
+      "type": "expense",
+      "amount": "59.99",
+      "note": "Weekly groceries",
+      "transaction_date": "2025-09-05",
+      "created_at": "2025-09-05T10:00:00.000Z",
+      "updated_at": "2025-09-05T10:00:00.000Z"
+    },
+    {
+      "id": "102",
+      "user_id": 1,
+      "category_id": 1,
+      "type": "expense",
+      "amount": "1500.00",
+      "note": "Salary",
+      "transaction_date": "2025-09-01",
+      "created_at": "2025-09-01T09:00:00.000Z",
+      "updated_at": "2025-09-01T09:00:00.000Z"
+    },
+    {
+      "id": "103",
+      "user_id": 1,
+      "category_id": "11",
+      "type": "income",
+      "amount": "1500.00",
+      "note": "Next Salary",
+      "transaction_date": "2025-09-01",
+      "created_at": "2025-09-01T09:00:00.000Z",
+      "updated_at": "2025-09-01T09:00:00.000Z",
+      "category": "12"
+    },
+    {
+      "id": "a0c8",
+      "amount": "12",
+      "type": "income",
+      "date": "2025-09-24",
+      "category": "",
+      "note": "asdfsadfads",
+      "category_id": "1"
+    }
+  ],
+  "bills": [
+    {
+      "id": "33",
+      "user_id": 1,
+      "category_id": 15,
+      "name": "Internet",
+      "amount": "49.99",
+      "due_date": "2025-09-10",
+      "status": "overdue",
+      "is_overdue": true,
+      "created_at": "2025-09-01",
+      "updated_at": "2025-09-12"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "7",
+      "user_id": 1,
+      "category_id": 12,
+      "amount_limit": "400.00",
+      "start_date": "2025-09-01",
+      "end_date": "2025-09-30",
+      "created_at": "2025-09-01",
+      "updated_at": "2025-09-01"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "5",
+      "user_id": 1,
+      "plan": "pro",
+      "status": "active",
+      "start_date": "2025-09-12",
+      "end_date": "2025-10-12"
+    }
+  ],
+  "payments": [
+    {
+      "id": "99",
+      "user_id": 1,
+      "plan": "pro",
+      "amount": 99,
+      "status": "success",
+      "currency": "ETB",
+      "tx_ref": "CHAPA_66e2c1a9e3f5f",
+      "paid_at": "2025-09-12T10:15:00.000Z"
+    }
+  ],
+  "adminLogs": [
+    {
+      "id": "1",
+      "admin_id": 1,
+      "action": "Changed User Role",
+      "details": {
+        "user_id": 2,
+        "new_role": "admin"
+      },
+      "created_at": "2025-09-14T09:00:00.000Z"
+    }
+  ]
+}

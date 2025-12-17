@@ -1,0 +1,114 @@
+{
+    "transactions": [
+        {
+            "id": 1,
+            "type": "Income",
+            "category": "Salary",
+            "account": "Checking Account",
+            "amount": 2500,
+            "note": "Monthly salary payment",
+            "date": "Jan 15, 2024"
+        },
+        {
+            "id": 2,
+            "type": "Expense",
+            "category": "Food & Dining",
+            "account": "Credit Card",
+            "amount": 45.5,
+            "note": "Lunch at downtown restaurant",
+            "date": "Jan 14, 2024"
+        },
+        {
+            "id": 3,
+            "type": "Transfer",
+            "category": "Savings",
+            "account": "Savings Account",
+            "amount": 500,
+            "note": "Monthly savings transfer",
+            "date": "Jan 13, 2024"
+        },
+        {
+            "id": 4,
+            "type": "Expense",
+            "category": "Transportation",
+            "account": "Checking Account",
+            "amount": 120,
+            "note": "Gas station fill-up",
+            "date": "Jan 12, 2024"
+        },
+        {
+            "id": 5,
+            "type": "Income",
+            "category": "Freelance",
+            "account": "Checking Account",
+            "amount": 800,
+            "note": "Web design project payment",
+            "date": "Jan 10, 2024"
+        }
+    ],
+    "users": [
+        {
+            "id": "1",
+            "profile": {
+                "name": "John Doe",
+                "email": "john.doe@example.com",
+                "initials": "JD",
+                "phone": "+1 (555) 123-4567",
+                "subscription": "premium",
+                "status": "active",
+                "joinDate": "2024-01-15",
+                "lastActive": "2024-01-20"
+            },
+            "stats": {
+                "totalTransactions": 156,
+                "totalSpent": 12450.75
+            }
+        },
+        {
+            "id": "2",
+            "profile": {
+                "name": "Sarah Johnson",
+                "email": "sarah.j@example.com",
+                "initials": "SJ",
+                "phone": "+1 (555) 987-6543",
+                "subscription": "free",
+                "status": "inactive",
+                "joinDate": "2024-02-10",
+                "lastActive": "2024-03-01"
+            },
+            "stats": {
+                "totalTransactions": 89,
+                "totalSpent": 6780.25
+            }
+        },
+        {
+            "id": "3",
+            "profile": {
+                "name": "Michael Lopez",
+                "email": "michael.lopez@example.com",
+                "initials": "ML",
+                "phone": "+1 (555) 222-3344",
+                "subscription": "free",
+                "status": "active",
+                "joinDate": "2024-03-05",
+                "lastActive": "2024-03-07"
+            },
+            "stats": {
+                "totalTransactions": 45,
+                "totalSpent": 2100.9
+            }
+        }
+    ],
+    "categories": [
+        { "id": 1, "name": "Groceries" },
+        { "id": 2, "name": "Utilities" },
+        { "id": 3, "name": "Entertainment" },
+        { "id": 4, "name": "Transportation" },
+        { "id": 5, "name": "Dining Out" },
+        { "id": 6, "name": "Healthcare" },
+        { "id": 7, "name": "Education" },
+        { "id": 8, "name": "Travel" },
+        { "id": 9, "name": "Shopping" },
+        { "id": 10, "name": "Miscellaneous" }
+    ]
+}
