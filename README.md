@@ -188,8 +188,8 @@ php artisan test
 ---
 
 ## 📈 Deployment
-- Backend deployable on Render / Railway / VPS
-- Frontend deployable on Vercel / Netlify
+- Backend deployable on Render
+- Frontend deployable on Vercel
 - Docker-ready for production environments
 
 ---
